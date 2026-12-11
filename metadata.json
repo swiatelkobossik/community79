@@ -1,0 +1,6 @@
+{
+  "name": "Community 79 — Zaproszenie Discord",
+  "description": "Oficjalna strona społeczności Community 79 w stylu Vercel z bezpośrednim zaproszeniem na serwer Discord dc.gg/community79.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
